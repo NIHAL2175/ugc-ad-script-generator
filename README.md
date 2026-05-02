@@ -93,9 +93,3 @@ Most AI-generated UGC content sounds like a press release. This pack is differen
 This project was developed as part of the Future Interns Prompt Engineering Internship Program, focusing on building real-world AI solutions using structured prompt systems.
 
 ----
-# Author
-Mamatha
-
-CSE-AIML STUDENT
-
-Prompt Engineering Intern
